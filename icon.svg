@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="36" height="36" role="img" aria-label="Model provider label">
+  <defs>
+    <linearGradient id="mpl-a" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9dbcf8"/>
+      <stop offset="1" stop-color="#6f97e8"/>
+    </linearGradient>
+    <linearGradient id="mpl-b" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5b8def"/>
+      <stop offset="1" stop-color="#2f5fb8"/>
+    </linearGradient>
+  </defs>
+  <!-- 供应商：实心小方块 -->
+  <rect x="3" y="13" width="10" height="10" rx="3" fill="url(#mpl-a)"/>
+  <!-- 连接 -->
+  <path d="M14.5 18h5" stroke="#6f97e8" stroke-width="2" stroke-linecap="round"/>
+  <!-- 模型名：空心胶囊 -->
+  <rect x="20.5" y="12" width="12.5" height="12" rx="6" fill="none" stroke="url(#mpl-b)" stroke-width="2.5"/>
+</svg>

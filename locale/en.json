@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Model provider label",
+    "description": "The composer's model button shows the provider beside the model name, so identical model names offered by different providers stay distinguishable."
+  }
+}
